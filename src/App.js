@@ -1,24 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
-
+import React from "react";
+import { Routes, Route, useLocation } from "react-router-dom";
+import Header from "./Components/Header";
+import Prolistscreen from "./Components/Prolistscreen";
+import Add from "./Components/Add";
+import Login from "./Components/Login";
 function App() {
+  const location = useLocation();
+  const hideHeaderPaths = ["/", "/login"];
+  const showHeader = !hideHeaderPaths.includes(location.pathname);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      {showHeader && <Header />}
+      <main style={{ paddingTop: showHeader ? 70 : 0 }}>
+        <Routes>
+          <Route path="/" element={<Login />} />
+          <Route path="/prolist" element={<Prolistscreen />} />
+          <Route path="/add" element={<Add />} />
+        </Routes>
+      </main>
+    </>
   );
 }
 

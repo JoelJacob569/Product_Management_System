@@ -1,0 +1,47 @@
+.webbody {
+  background-image: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2070");
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+.logcon {
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.641);
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  gap: 20px;
+}
+.addpage h1 {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+.addpage form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.prolist {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+}
+.pms,
+.product-card {
+  flex: 0 1 300px;
+  box-sizing: border-box;
+  max-width: 320px;
+  width: 100%;
+}
+.proscreen {
+  padding: 20px;
+}
